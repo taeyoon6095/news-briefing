@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T07:00:00+09:00",
+  "headline_summary": [
+    "11월 수출 사상 최대, 연 1조 달러 돌파",
+    "예산안 처리 시한 앞두고 여야 협상 계속",
+    "'모두의 AI' 이달 15일 무료로 문을 연다"
+  ],
+  "top_story": {
+    "title": "수출 첫 1조 달러 시대 열렸다",
+    "summary": "산업통상부는 11월 수출이 월 기준 역대 가장 많았다고 12월 1일 밝혔다. 올해 1~11월 수출을 모두 더하면 처음으로 1조 달러를 넘는다. 반도체가 전체 수출의 절반 넘게 차지해 한 품목 쏠림은 숙제로 남았다. 무역수지는 22개월째 흑자다.",
+    "section": "종합",
+    "sources": [
+      {
+        "name": "이투데이",
+        "url": "https://www.etoday.co.kr/news/view/2655232"
+      },
+      {
+        "name": "뉴스웨이",
+        "url": "https://newsway.co.kr/news/view?ud=2026120112022793330"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "name": "종합",
+      "items": [
+        {
+          "title": "예산안 합의 불발, 2일 재협상",
+          "summary": "법정 처리 시한을 하루 앞두고 여야가 합의에 이르지 못했다. 2일에 협상을 다시 열기로 했다. 짧은 속보라 쟁점은 아직 알려지지 않았다.",
+          "sources": [
+            {
+              "name": "뉴시스",
+              "url": "https://www.newsis.com/view/NISX20261202_0003891545"
+            }
+          ]
+        },
+        {
+          "title": "김정은 위원장, 열차 타고 베이징 도착",
+          "summary": "김정은 국무위원장이 1일 오후 열차로 베이징에 도착했다. 방중 목적과 회담 일정은 아직 확인되지 않았다.",
+          "sources": [
+            {
+              "name": "뉴시스",
+              "url": "https://www.newsis.com/view/NISX20261202_0003891582"
+            }
+          ]
+        },
+        {
+          "title": "미 국방장관 방일, 뒤로 미뤄질 듯",
+          "summary": "8~9일로 잡혔던 헤그세스 미 국방장관의 일본 방문이 늦춰질 전망이라고 일본 언론이 전했다. 미국 의회 일정 때문이라고 한다. 미일 국방장관 회담은 내년 초로 넘어갈 수 있다.",
+          "sources": [
+            {
+              "name": "뉴시스",
+              "url": "https://www.newsis.com/view/NISX20261202_0003891558"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "경제",
+      "items": [
+        {
+          "title": "코스피 나흘 연속 올라 5284 마감",
+          "summary": "1일 코스피가 1.21% 올라 5284.58로 끝났다. 외국인이 사흘째 샀지만 삼성전자와 SK하이닉스에 몰렸다. 4일 미국 고용지표와 8~9일 FOMC가 다음 변수다.",
+          "sources": [
+            {
+              "name": "Businesskorea",
+              "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282621"
+            },
+            {
+              "name": "이투데이",
+              "url": "https://www.etoday.co.kr/news/view/2655477"
+            }
+          ]
+        },
+        {
+          "title": "뉴욕증시 AI주 반등에 3대 지수 상승",
+          "summary": "1일 뉴욕증시는 AI 관련주가 되살아나며 세 지수 모두 올랐다. 다우는 5만 선, 나스닥은 1.31% 올랐다.",
+          "sources": [
+            {
+              "name": "뉴시스",
+              "url": "https://www.newsis.com/view/NISX20261202_0003891569"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "사회",
+      "items": [
+        {
+          "title": "LEET 부정 의혹, 만점자 숨져도 수사 계속",
+          "summary": "AI로 부정행위를 했다는 의혹을 받던 LEET 만점자가 숨졌다. 그래도 경찰은 지난달 26일 압수수색을 했고, 영장에는 공범이 적혀 있다. 휴대전화 분석이 수사의 열쇠다.",
+          "sources": [
+            {
+              "name": "뉴시스(다음 뉴스)",
+              "url": "https://v.daum.net/v/20261202060301264"
+            }
+          ]
+        },
+        {
+          "title": "HD현대중공업 이주노동자 계약 종료 논란",
+          "summary": "HD현대중공업 작업반장이 집회에 가면 잘릴 수 있다고 말한 녹취를 하청지회가 공개했다. 노조에 가입한 베트남 노동자는 이후 계약 종료를 통보받았다. 회사는 직무평가에 따른 결정이라고 밝혔다.",
+          "sources": [
+            {
+              "name": "매일노동뉴스(다음 뉴스)",
+              "url": "https://v.daum.net/v/20261202063216680"
+            }
+          ]
+        },
+        {
+          "title": "의붓딸 성폭행 계부에 징역 35년",
+          "summary": "두 의붓딸을 성폭행한 계부가 1심에서 징역 35년을 받았다. 피고인은 항소했다. 폭행과 생활 통제 탓에 아이들이 저항하기 어려웠다고 한다.",
+          "sources": [
+            {
+              "name": "YTN(다음 뉴스)",
+              "url": "https://v.daum.net/v/20261202061913522"
+            }
+          ]
+        },
+        {
+          "title": "원주 영동고속도로 역주행, 2명 사망",
+          "summary": "1일 원주 영동고속도로에서 거꾸로 달리던 승용차가 차량 6대와 부딪쳤다. 역주행 차량 운전자와 동승자가 숨졌다. 경찰이 경위를 조사 중이다.",
+          "sources": [
+            {
+              "name": "뉴시스",
+              "url": "https://www.newsis.com/view/NISX20261202_0003891577"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IT·과학",
+      "items": [
+        {
+          "title": "국민 AI '모두의 AI', 15일 문 연다",
+          "summary": "과기정통부 장관이 국무회의에서 이달 15일 '모두의 AI'를 내놓겠다고 밝혔다. 누구나 무료로 쓸 수 있다. 지금은 3개 컨소시엄이 시험 서비스를 운영 중이다.",
+          "sources": [
+            {
+              "name": "아주경제",
+              "url": "https://www.ajunews.com/view/20261201140449126"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "국제",
+      "items": [
+        {
+          "title": "트럼프, 이란과 합의 찾지 않는다",
+          "summary": "트럼프 대통령이 1일 이란과의 합의를 찾고 있지 않다고 말했다. 카타르는 두 나라의 협상 재개를 중재하고 있다.",
+          "sources": [
+            {
+              "name": "알자지라",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack"
+            }
+          ]
+        },
+        {
+          "title": "미 민주당 상원, 슈머 대표 다시 선택",
+          "summary": "민주당 상원 당선자들이 비밀투표로 슈머 의원을 내년 원내대표로 뽑았다. 세대교체 요구가 있었지만 기존 지도부가 이어진다.",
+          "sources": [
+            {
+              "name": "알자지라",
+              "url": "https://www.aljazeera.com/news/2026/12/1/democrats-pick-old-guard-schumer-in-senate-majority-leader-race"
+            }
+          ]
+        },
+        {
+          "title": "이스라엘 야권 손잡고 총리 교체 노려",
+          "summary": "전 군 참모총장 아이젠코트가 베네트, 라피드와 연합에 합의했다. 네타냐후 총리를 바꾸겠다는 목표다. 세부 내용은 아직 확인되지 않았다.",
+          "sources": [
+            {
+              "name": "알자지라",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/israel-coalition-talks-live-eisenkot-bennett-unite-to-oust-netanyahu"
+            }
+          ]
+        },
+        {
+          "title": "엔비디아 CEO, 미 의회서 비공개 증언",
+          "summary": "젠슨 황 CEO가 1일 하원 외교위원회에서 비공개로 증언했다. 중국 정보기관과 연결됐다는 의혹이 있는 여성과의 관계 보도 때문이다. 황 CEO는 기밀을 넘기지 않았다고 말했다.",
+          "sources": [
+            {
+              "name": "알자지라",
+              "url": "https://www.aljazeera.com/economy/2026/12/1/nvidia-ceo-faces-congressional-grilling-after-affair-with-alleged-spy"
+            }
+          ]
+        },
+        {
+          "title": "트럼프 \"튀르키예, F-35 살 수 있게 됐다\"",
+          "summary": "트럼프 대통령이 튀르키예가 러시아제 방공망을 처분하는 대신 F-35를 살 수 있다고 말했다. 튀르키예 쪽 확인은 아직 없다.",
+          "sources": [
+            {
+              "name": "알자지라",
+              "url": "https://www.aljazeera.com/news/2026/12/1/trump-says-turkiye-will-give-up-russian-defense-system-and-get-f-35s"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

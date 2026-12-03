@@ -1,0 +1,277 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T07:00:00+09:00",
+  "headline_summary": [
+    "김정은, 중국 방문 마치고 오늘 새벽 귀국",
+    "코스피 3%대 올라 5,500선 회복",
+    "미국·이란, 호르무즈 일대 충돌 계속"
+  ],
+  "top_story": {
+    "title": "김정은, 중국 방문 끝내고 귀국",
+    "summary": "김정은 위원장이 이번 주 중국에서 시진핑 주석과 두 차례 만났어요. 톈진의 산업 현장도 둘러봤어요. 4일 새벽 북한으로 돌아왔어요. 중국 쪽 발표에는 비핵화 얘기가 빠졌어요.",
+    "section": "종합",
+    "sources": [
+      {
+        "name": "연합뉴스(한민족센터)",
+        "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1449319"
+      },
+      {
+        "name": "The Star(AFP)",
+        "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/03/where-china-north-korea-ties-sit-after-kim039s-grand-beijing-visit"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "name": "종합",
+      "items": [
+        {
+          "title": "군, 북한 핵잠수함 거의 완성 추정",
+          "summary": "군이 국회에 낸 자료에서 북한 핵추진잠수함의 겉모습이 건조 마무리 단계로 보인다고 평가했어요. 군이 이렇게 공식 언급한 건 처음이에요. 미국과 함께 건조 동향을 계속 살피고 있어요.",
+          "sources": [
+            {
+              "name": "연합뉴스(한민족센터)",
+              "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1449316"
+            }
+          ]
+        },
+        {
+          "title": "전국 법원장 46명, 오늘 오후 회의",
+          "summary": "오늘 오후 대법원에서 전국 법원장들이 모여요. 민주당이 대법원장 탄핵을 당의 방침으로 정한 상황이에요. 공식 안건은 아니지만 사법부 독립 문제가 오갈 수 있어요.",
+          "sources": [
+            {
+              "name": "연합뉴스(한민족센터)",
+              "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1449313"
+            }
+          ]
+        },
+        {
+          "title": "계엄 2년, 일상 속 갈등 깊어졌다",
+          "summary": "계엄 선포 2년을 맞아 정치 갈등이 가족과 직장까지 들어왔다는 기획이에요. 성인 10명 중 3명 넘게 정치 얘기를 조심한다고 했어요. 전문가들은 대화와 협치가 필요하다고 해요.",
+          "sources": [
+            {
+              "name": "헤럴드경제(다음)",
+              "url": "https://v.daum.net/v/20261204064636516"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "경제",
+      "items": [
+        {
+          "title": "코스피 3% 넘게 올라 5,500 회복",
+          "summary": "3일 코스피가 5,518에 마감했어요. 외국인과 기관이 사고 개인이 팔았어요. 반도체와 전력기기 종목이 강세였어요.",
+          "sources": [
+            {
+              "name": "네이트뉴스",
+              "url": "https://m.news.nate.com/view/20261203n28551"
+            },
+            {
+              "name": "뉴스핌",
+              "url": "https://www.newspim.com/news/view/20261203000940"
+            }
+          ]
+        },
+        {
+          "title": "환율 1,321원, 2년 2개월 만에 최저",
+          "summary": "원·달러 환율이 1,321원으로 마감했어요. 외국인의 주식 매수와 수출기업의 달러 매도 덕분이에요. 앞으로는 미국 고용지표가 변수예요.",
+          "sources": [
+            {
+              "name": "뉴스1",
+              "url": "https://www.news1.kr/finance/general-stock/6375275"
+            }
+          ]
+        },
+        {
+          "title": "가계 재산 중 금융자산 비중 9년 만에 최고",
+          "summary": "가구당 금융자산은 평균 1억 4,890만원으로 1년 새 8.8% 늘었어요. 부동산 비중은 70.3%로 줄었어요. 다만 저축 늘어난 몫의 대부분은 자산 상위 20% 가구에 몰렸어요.",
+          "sources": [
+            {
+              "name": "한국경제",
+              "url": "https://www.hankyung.com/article/2026120382181"
+            }
+          ]
+        },
+        {
+          "title": "서울 아파트값 95주 만에 내림세",
+          "summary": "부동산원 조사에서 서울 아파트값이 0.01% 내렸어요. 2025년 2월 이후 처음이에요. 강남·서초·송파가 많이 내렸고 강북은 오름세를 유지했어요.",
+          "sources": [
+            {
+              "name": "뉴스핌",
+              "url": "https://www.newspim.com/news/view/20261203001119"
+            }
+          ]
+        },
+        {
+          "title": "증권사 3분기 이익 60% 급감",
+          "summary": "증권사 61곳의 3분기 순이익이 2조원대로 전 분기보다 60% 줄었어요. 주가 하락으로 거래가 크게 줄어든 탓이에요. 금감원은 자본 규제를 손보겠다고 했어요.",
+          "sources": [
+            {
+              "name": "연합뉴스(한민족센터)",
+              "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1449304"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "사회",
+      "items": [
+        {
+          "title": "AI 커닝 세무사 수석 영장 기각, 방지 예산 213억",
+          "summary": "세무사 시험에서 AI로 부정행위를 한 혐의의 수석 합격자에 대한 구속영장이 기각됐어요. 법원은 도망이나 증거 없애기 걱정이 크지 않다고 봤어요. 한편 내년 노동부 예산에는 자격시험 AI 부정행위 방지비 213억원이 새로 잡혔어요.",
+          "sources": [
+            {
+              "name": "네이트뉴스(데일리안)",
+              "url": "https://m.news.nate.com/view/20261203n38497"
+            },
+            {
+              "name": "매일노동뉴스(다음)",
+              "url": "https://v.daum.net/v/20261204063219331"
+            }
+          ]
+        },
+        {
+          "title": "AI 부정행위, 학교 내신 평가도 바꾼다",
+          "summary": "AI 커닝 걱정이 학교 시험까지 번졌어요. 서울시교육청은 서술·논술형 평가를 2029년까지 절반 이상으로 늘릴 계획이에요. 교사 부담을 덜어줄 방안도 필요하다는 지적이에요.",
+          "sources": [
+            {
+              "name": "뉴시스(다음)",
+              "url": "https://v.daum.net/v/20261204060247884"
+            }
+          ]
+        },
+        {
+          "title": "AI가 만든 가짜 전문가 광고 늘어",
+          "summary": "AI로 만든 가짜 의사·약사가 건강식품을 파는 광고가 계속 나와요. 법은 고쳐졌지만 소비자가 가려내기 어려워요. 전문가들은 계정 차단보다 판매자 추적이 필요하다고 해요.",
+          "sources": [
+            {
+              "name": "뉴시스(다음)",
+              "url": "https://v.daum.net/v/20261204060302920"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IT·과학",
+      "items": [
+        {
+          "title": "젠슨 황, 美 상원서 3시간 질의받아",
+          "summary": "엔비디아 대표가 상원 청문회에서 중국 반도체 몰래 수출 의혹을 추궁당했어요. 사용자를 추적할 시스템이 없다고 인정했어요. 위원회는 관련 기록을 보관하라고 지시했어요.",
+          "sources": [
+            {
+              "name": "지디넷코리아",
+              "url": "https://zdnet.co.kr/view/?no=20261204064222"
+            },
+            {
+              "name": "연합뉴스(한민족센터)",
+              "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1449318"
+            }
+          ]
+        },
+        {
+          "title": "NSA, 양자 시대 대비 암호 전환 권고",
+          "summary": "미 국가안보국(NSA)이 새 암호 방식으로 빨리 바꾸라고 권고했어요. 백악관은 당장 큰 위협은 아니라고 했어요. 암호가 뚫렸다는 소문이 돌았고, 비트코인은 하루 11% 내렸어요.",
+          "sources": [
+            {
+              "name": "지디넷코리아",
+              "url": "https://zdnet.co.kr/view/?no=20261203221328"
+            }
+          ]
+        },
+        {
+          "title": "아마존 공개 AI '에르고' 인기",
+          "summary": "아마존이 코딩에 강한 AI 모델을 내려받아 쓸 수 있게 공개했어요. AI 모델 공유 사이트 허깅페이스 인기 1위에 올랐어요. 아마존은 아마존 자체 평가에선 경쟁 모델보다 점수가 낮지만 더 빠르고 싸다고 해요.",
+          "sources": [
+            {
+              "name": "지디넷코리아",
+              "url": "https://zdnet.co.kr/view/?no=20261204044913"
+            }
+          ]
+        },
+        {
+          "title": "삼성 D램 기술 유출, 징역 10년·7년 구형",
+          "summary": "삼성 D램(반도체 메모리) 기술을 중국 업체에 넘긴 혐의의 전직 직원 2명에게 중형이 구형됐어요. 피고인들은 무죄를 주장해요. 선고는 내년 2월 17일이에요.",
+          "sources": [
+            {
+              "name": "지디넷코리아",
+              "url": "https://zdnet.co.kr/view/?no=20261203183606"
+            }
+          ]
+        },
+        {
+          "title": "EU, 딥페이크 음란물 AI 앱 금지 시행",
+          "summary": "유럽연합(EU)이 동의 없는 성적 이미지를 만드는 AI를 12월 2일부터 막아요. 개발사는 해로운 요청을 막는 장치를 갖춰야 해요. 어기면 큰 과징금을 물 수 있어요.",
+          "sources": [
+            {
+              "name": "지디넷코리아",
+              "url": "https://zdnet.co.kr/view/?no=20261203224456"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "국제",
+      "items": [
+        {
+          "title": "호르무즈 일대 충돌 격화, 협상은 막혀",
+          "summary": "미군이 이란의 방공·미사일 기지를 자주 때리고 있어요. 트럼프 대통령은 합의가 꼭 필요하진 않다며 봉쇄를 이어가겠다고 했어요. 국제 유가는 배럴당 96달러를 넘었어요.",
+          "sources": [
+            {
+              "name": "TIME",
+              "url": "https://time.com/article/2026/12/03/iran-us-strait-hormuz-fighting-war-blockade-trump/"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
+            }
+          ]
+        },
+        {
+          "title": "이스라엘 야당 의원 6명, 베네트 당 떠나",
+          "summary": "베네트 대표가 아랍계 정당 지지를 받는 소수 정부에 반대하자 의원 6명이 당을 나왔어요. 이들은 아이젠코트와 정권 교체 협상을 이어가요. 연정 1차 시한은 12월 6일이에요.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/3/six-israeli-mps-defect-from-bennetts-party-enter-talks-with-eisenkot"
+            }
+          ]
+        },
+        {
+          "title": "사우디 합동훈련서 시리아 장교 4명 사망",
+          "summary": "사우디에서 열린 해군 합동훈련 중 사고로 시리아 해군사령관 등 4명이 숨졌어요. 두 나라는 함께 조사하기로 했어요. 양국 정부는 공격이 아닌 사고라고 밝혔어요.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/3/several-syrian-soldiers-killed-in-military-exercise-in-saudi-arabia"
+            }
+          ]
+        },
+        {
+          "title": "에티오피아, 대통령제로 헌법 바꿨다",
+          "summary": "에티오피아 의회가 내각제를 대통령제로 바꾸는 개헌안을 통과시켰어요. 아비 총리가 2027년 4월 대통령이 돼 6년간 맡게 돼요. 총리는 한 번 더 연임할 수 있어요.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/3/ethiopias-pm-abiy-ahmed-to-become-president-amid-constitutional-overhaul"
+            }
+          ]
+        },
+        {
+          "title": "UAE, 수단 중재 협의체에서 빠진다",
+          "summary": "아랍에미리트(UAE)가 수단 내전을 중재하던 4개국 협의체에서 나가겠다고 밝혔어요. 앞으로 유엔을 통한 인도적 지원에 집중한대요. 수단 정부는 환영했어요.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/3/sudan-welcomes-uaes-quad-exit-calls-for-end-to-interference-in-affairs"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

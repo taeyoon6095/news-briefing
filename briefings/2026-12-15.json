@@ -1,0 +1,251 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T06:58:00+09:00",
+  "headline_summary": [
+    "12·3 계엄 관련 첫 내란 유죄 확정",
+    "정부 지원 '모두의 AI' 오늘 서비스 시작",
+    "강원 산지 1.2m 눈, 내일 전국 눈비"
+  ],
+  "top_story": {
+    "title": "계엄 내란 사건, 첫 형 확정",
+    "summary": "대법원이 이상민 전 행안부 장관의 상고를 물리치고 징역 9년을 확정했다. 12·3 계엄 사건에서 유죄가 굳어진 첫 사례다. 언론사 단전·단수 지시가 실제로 실행되지 않았어도 내란에 가담한 죄는 인정된다고 봤다.",
+    "section": "종합",
+    "sources": [
+      {
+        "name": "뉴스1",
+        "url": "https://www.news1.kr/society/court-prosecution/6385904"
+      },
+      {
+        "name": "경향신문",
+        "url": "https://www.khan.co.kr/article/202612141342001/"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "name": "종합",
+      "items": [
+        {
+          "title": "대통령 순방 중 신임 장관 2명 임명",
+          "summary": "이재명 대통령이 미국 순방 중에 행안부와 문체부 장관 임명을 재가했다. 청문보고서가 채택된 지 몇 시간 만이다. 야당은 강하게 반발하고 있다.",
+          "sources": [
+            {
+              "name": "뉴스1",
+              "url": "https://www.news1.kr/politics/president/6386140"
+            },
+            {
+              "name": "YTN",
+              "url": "https://www.ytn.co.kr/_ln/0101_202612141540221658"
+            }
+          ]
+        },
+        {
+          "title": "대법원장 탄핵심판, 29일 첫 절차",
+          "summary": "헌법재판소가 조희대 대법원장 탄핵심판의 첫 준비 절차를 29일에 열기로 했다. 대법원장 측은 21일까지 답변서를 내야 한다.",
+          "sources": [
+            {
+              "name": "뉴스1",
+              "url": "https://www.news1.kr/society/court-prosecution/6386571"
+            }
+          ]
+        },
+        {
+          "title": "G20 정상회의 시작, 한국 대통령도 참석",
+          "summary": "이재명 대통령이 마이애미 G20 첫 세션에 참석해 각국 정상과 사진을 찍고 시진핑 주석과 인사를 나눴다. 반도체와 AI 분야에 과감히 투자하겠다는 뜻도 밝혔다.",
+          "sources": [
+            {
+              "name": "연합뉴스(서플)",
+              "url": "https://supple.kr/news/cmxnravqh1begvrxh00nnfuz2"
+            },
+            {
+              "name": "파이낸셜뉴스",
+              "url": "https://fnnews.com/news/202612150154298203"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "경제",
+      "items": [
+        {
+          "title": "코스피 반등, 환율은 1322원대로 하락",
+          "summary": "14일 코스피는 1.3% 올라 5131에 마감했지만 외국인은 7거래일째 팔았다. 원·달러 환율은 5.4원 내려 1322.3원이 됐다. 유가 하락과 미국 기술주 강세, 연말 수출업체의 달러 매도가 영향을 줬다.",
+          "sources": [
+            {
+              "name": "라이센스뉴스",
+              "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=213055"
+            },
+            {
+              "name": "베타뉴스",
+              "url": "https://www.betanews.net/article/view/beta202612140175"
+            }
+          ]
+        },
+        {
+          "title": "국내 금값, 최고점 대비 4할 넘게 하락",
+          "summary": "한국거래소(KRX) 금시장에서 금 한 돈 값이 연초 100만원대에서 58만원대로 내려와 약 42% 떨어졌다. 11일 하루 낙폭은 2014년 이후 가장 컸다.",
+          "sources": [
+            {
+              "name": "이데일리(네이트)",
+              "url": "https://news.nate.com/view/20261214n03771"
+            }
+          ]
+        },
+        {
+          "title": "근로자 세금 10년 새 두 배로",
+          "summary": "근로자 1인당 소득세가 2014년 150만원에서 2024년 309만원으로 늘었다. 물가가 올라도 세금 구간이 그대로여서 부담이 커진다는 지적이다.",
+          "sources": [
+            {
+              "name": "한국경제(네이트)",
+              "url": "https://news.nate.com/view/20261214n30255"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "사회",
+      "items": [
+        {
+          "title": "강원 산지 1.2m 눈, 비닐하우스 조심",
+          "summary": "강원 산지에 눈이 1.2m 넘게 쌓였고 오늘 아침까지 더 내린다. 무거운 눈이라 축사와 비닐하우스가 무너질 수 있다. 16~17일에도 전국에 비나 눈이 예보됐다.",
+          "sources": [
+            {
+              "name": "이데일리(다음)",
+              "url": "https://v.daum.net/v/20261214215831901"
+            }
+          ]
+        },
+        {
+          "title": "광주 아파트서 여성 2명 숨져",
+          "summary": "50대 남성이 술자리에서 여성 두 명을 흉기로 살해한 혐의로 구속영장이 신청됐다. 이 남성과 교제 상대 사이에는 서로 교제폭력으로 신고한 건이 8번 있었다. 보호 조치가 끝난 지 엿새 만의 일이다.",
+          "sources": [
+            {
+              "name": "YTN(다음)",
+              "url": "https://v.daum.net/v/20261214220715104"
+            }
+          ]
+        },
+        {
+          "title": "HD현대중공업 안전점검서 798건 적발",
+          "summary": "노동부가 울산·군산 조선소를 특별 점검해 안전 규정 위반 798건을 찾아냈다. 형사 처벌 대상이 493건, 과태료가 305건이다. 다시 점검하겠다는 계획도 밝혔다.",
+          "sources": [
+            {
+              "name": "매일노동뉴스(다음)",
+              "url": "https://v.daum.net/v/20261215063221057"
+            }
+          ]
+        },
+        {
+          "title": "소방관 암 사망, 법원이 순직 인정",
+          "summary": "법원이 14년 일한 소방관의 신장암 사망을 위험직무순직으로 인정했다. 화재 현장에서 해로운 물질에 자주 노출된 점을 근거로 들었다. 직업성 암으로는 처음이다.",
+          "sources": [
+            {
+              "name": "매일노동뉴스(다음)",
+              "url": "https://v.daum.net/v/20261215063207038"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IT·과학",
+      "items": [
+        {
+          "title": "'모두의 AI' 오늘부터 이용 가능",
+          "summary": "SK텔레콤, 카카오, KT가 만든 AI 서비스 세 가지가 오늘 문을 열었다. 말로 시키면 KTX 표 예매 같은 일을 대신 해 준다. 정부가 내년에 2,500억원을 쓴다.",
+          "sources": [
+            {
+              "name": "KMJ",
+              "url": "https://www.kmjournal.net/news/articleView.html?idxno=14603"
+            },
+            {
+              "name": "뉴데일리",
+              "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450345.html"
+            },
+            {
+              "name": "바이라인네트워크",
+              "url": "https://byline.network/2026/12/2-504/"
+            }
+          ]
+        },
+        {
+          "title": "삼성전자, 16일부터 연말 전략회의",
+          "summary": "삼성전자가 16~18일 가전·모바일 부문, 23일 반도체 부문 회의를 연다. 메모리 값이 올라 원가 부담이 커진 만큼 내년 계획이 논의된다.",
+          "sources": [
+            {
+              "name": "데일리안(네이트)",
+              "url": "https://m.news.nate.com/view/20261215n02201"
+            }
+          ]
+        },
+        {
+          "title": "화웨이 \"내년 중국 AI, 규모 열 배로\"",
+          "summary": "화웨이 임원이 중국 AI 모델의 크기가 내년에 크게 커질 거라고 말했다. 미국 규제 속에서 자체 칩으로 학습을 돕겠다는 구상이다. 전력과 제조 한계는 숙제로 남았다.",
+          "sources": [
+            {
+              "name": "이데일리",
+              "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01262806645678848"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "국제",
+      "items": [
+        {
+          "title": "러시아·우크라, 연말연시 휴전 추진",
+          "summary": "우크라이나 대통령이 성탄절, 새해, 정교회 성탄절 기간 휴전에 응할 준비가 됐다고 밝혔고 러시아 국방부도 세 차례 휴전을 지키겠다고 했다. 세부 사항은 미국과 조율 중이고 포로 교환도 준비 중이다.",
+          "sources": [
+            {
+              "name": "아나돌루 통신",
+              "url": "https://www.aa.com.tr/en/russia-ukraine-war/zelenskyy-confirms-3-ceasefires-with-russia-covering-western-orthodox-christmas-new-years-celebrations/4159064"
+            }
+          ]
+        },
+        {
+          "title": "미국·베트남 무역협정 서명",
+          "summary": "트럼프 대통령이 G20 기간에 베트남과 무역협정에 서명했다. 베트남은 미국산 대부분의 관세를 없애고 보잉 여객기와 방산 장비를 사들인다.",
+          "sources": [
+            {
+              "name": "아나돌루 통신",
+              "url": "https://www.aa.com.tr/en/asia-pacific/vietnam-to-eliminate-tariffs-on-almost-all-us-exports-buy-record-amount-of-us-defense-equipment-trump/4159119"
+            }
+          ]
+        },
+        {
+          "title": "트럼프, 인도와도 곧 무역협정",
+          "summary": "트럼프 대통령이 모디 총리와 만나기 전 인도와 협정에 서명하겠다고 말했다. 마이애미에서 서명될 가능성이 높다고 한다.",
+          "sources": [
+            {
+              "name": "아나돌루 통신",
+              "url": "https://www.aa.com.tr/en/americas/us-to-sign-trade-deal-with-india-trump-says-ahead-of-talks-with-modi/4159032"
+            }
+          ]
+        },
+        {
+          "title": "미국 새 수출 제한에 중국 반발",
+          "summary": "미국이 양자컴퓨터와 반도체 관련 4개 기술의 수출에 허가를 받도록 했다. 중국은 제한을 남용한다며 영향을 따져 대응하겠다고 했다.",
+          "sources": [
+            {
+              "name": "아나돌루 통신",
+              "url": "https://www.aa.com.tr/en/world/china-to-assess-impact-of-new-us-quantum-semiconductor-export-curbs/4159023"
+            }
+          ]
+        },
+        {
+          "title": "영국, 유엔 사무총장 후보 한 명 반대",
+          "summary": "영국 총리가 UAE가 미는 유엔 사무총장 후보를 반대하겠다고 했다. 수단 내전 관련 의혹을 후보가 부인한 점을 이유로 들었다.",
+          "sources": [
+            {
+              "name": "아나돌루 통신",
+              "url": "https://www.aa.com.tr/en/europe/britain-to-oppose-uae-backed-candidate-for-un-secretary-general/4159070"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
